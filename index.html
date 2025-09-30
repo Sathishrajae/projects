@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SLA Institute</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    header {
+      background: #0056d2;
+      color: white;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #ffdd57;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                  url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') center/cover no-repeat;
+      height: 85vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+    .btn {
+      padding: 12px 25px;
+      background: #ffdd57;
+      color: #333;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #ffc107;
+    }
+
+    /* Courses Section */
+    .courses {
+      padding: 60px 50px;
+      text-align: center;
+    }
+    .courses h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+      color: #0056d2;
+    }
+    .course-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h3 {
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    /* About Section */
+    .about {
+      background: #0056d2;
+      color: white;
+      padding: 60px 50px;
+      text-align: center;
+    }
+    .about h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      padding: 60px 50px;
+      text-align: center;
+    }
+    .testimonials h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+      color: #0056d2;
+    }
+    .testimonial {
+      background: white;
+      border-left: 5px solid #0056d2;
+      padding: 20px;
+      margin: 15px auto;
+      max-width: 700px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #ffdd57;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>SLA Institute</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Courses</a>
+      <a href="#">Login</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h2>Transform Your Skills with SLA</h2>
+      <p>Join thousands of students who achieved success with our training and placements.</p>
+      <a href="#" class="btn">Register Now</a>
+      <a href="#" class="btn">Login</a>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section class="courses">
+    <h2>Our Courses</h2>
+    <div class="course-cards">
+      <div class="card">
+        <h3>Python Fullstack</h3>
+        <p>Learn backend and frontend with Python, Django, React.</p>
+      </div>
+      <div class="card">
+        <h3>Java Developer</h3>
+        <p>Master Java, Spring Boot, Hibernate, and build strong apps.</p>
+      </div>
+      <div class="card">
+        <h3>Data Science</h3>
+        <p>Data analysis, ML, and AI with real-world projects.</p>
+      </div>
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS, JavaScript, and modern frameworks.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <h2>About SLA</h2>
+    <p>SLA Institute is dedicated to providing top-quality training and guaranteed placement assistance. 
+    We focus on practical learning, real-time projects, and professional development.</p>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>Success Stories</h2>
+    <div class="testimonial">
+      "Thanks to SLA, I got placed in TCS as a Python Developer. The mock tests and trainer guidance were amazing!" - ⭐⭐⭐⭐⭐
+    </div>
+    <div class="testimonial">
+      "The counselling and structured training helped me build confidence. Today, I work as a Java Developer in Infosys." - ⭐⭐⭐⭐⭐
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 SLA Institute | All Rights Reserved</p>
+    <p>
+      <a href="#">Facebook</a> | 
+      <a href="#">LinkedIn</a> | 
+      <a href="#">Instagram</a>
+    </p>
+  </footer>
+
+</body>
+</html>
